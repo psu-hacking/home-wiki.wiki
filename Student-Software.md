@@ -1,6 +1,8 @@
 # Student Software
 
-**Github student pack**
+**[Github Student Pack](https://education.github.com/pack)**
+
+link: https://education.github.com/pack
 
 Github offers a “student pack” to all college students, providing free, generous access to an enormous number of the best tools in the current developer world.  Please sign up!  Below is some info on a few of the “student pack” resources recommended by the PSU Hacking Club, though the complete list is massive and grows frequently.  
 
