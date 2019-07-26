@@ -1,4 +1,4 @@
-# Student Software
+# Student Software - Developer
 
 **[Github Student Pack](https://education.github.com/pack)**
 
@@ -19,7 +19,7 @@ In addition to active compiling / refactors, PyCharm manages your Python virtual
 PyCharm Community (free version, Pro is available with the Github “student pack”) is also currently endorsed by the PSU GIS certificate program.  The Pro version is essentially identical, but does add additional extensibility and complete Jupyter Notebook support.  
 
 -WebStorm:
-This editor supports common web grammars such as Pug/Jade, HTML, JavaScript + other ES6 stuff, etc.  This is a nice way to write Node.JS, client-side web services, etc. 
+This editor supports common web grammars such as Pug/Jade, HTML, JavaScript + other ES6 stuff, etc.  This is a nice way to write Node.JS, client-side web services, etc.
 
 **Heroku Dyno:**
 
@@ -29,3 +29,13 @@ Heroku is a popular web app hosting service, and support modern server/client la
 
 In addition to many cloud compute provider incentives (for example, Google’s GCP gives everyone $300 of credits), AWS, Azure, DigitalOcean all add student discounts.
 
+
+**Additional Software:**
+
+- [Arduino IDE](https://www.arduino.cc/en/main/software)
+- [R/Rstudio](https://www.rstudio.com/products/rstudio/download/#download)
+- [Fritzing](https://fritzing.org/download/)
+- [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+- [QGIS](https://qgis.org/en/site/forusers/download.html)
+- [MAMP](https://www.mamp.info/en/downloads/)
+- [MySQLWorkbench](https://www.mysql.com/products/workbench/)
