@@ -40,5 +40,5 @@ In addition to many cloud compute provider incentives (for example, Google’s G
 - [MAMP](https://www.mamp.info/en/downloads/)
 - [MySQLWorkbench](https://www.mysql.com/products/workbench/)
 - [Joplin](https://joplinapp.org/)
-- [calibre](https://calibre-ebook.com/)
+- [Calibre](https://calibre-ebook.com/)
 
