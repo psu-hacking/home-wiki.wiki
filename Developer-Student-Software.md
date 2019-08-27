@@ -39,3 +39,6 @@ In addition to many cloud compute provider incentives (for example, Google’s G
 - [QGIS](https://qgis.org/en/site/forusers/download.html)
 - [MAMP](https://www.mamp.info/en/downloads/)
 - [MySQLWorkbench](https://www.mysql.com/products/workbench/)
+- [Joplin](https://joplinapp.org/)
+- [calibre](https://calibre-ebook.com/)
+
